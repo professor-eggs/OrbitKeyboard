@@ -1134,6 +1134,7 @@ public class LatinIME extends InputMethodService implements
     }
 
     void onFinishInputViewInternal(final boolean finishingInput) {
+        if (orbitDialog != null) orbitDialog.dismiss();
         super.onFinishInputView(finishingInput);
         Log.i(TAG, "onFinishInputView");
         cleanupInternalStateForFinishInput();
@@ -1505,6 +1506,17 @@ public class LatinIME extends InputMethodService implements
 
     public void displaySettingsDialog() {
         launchSettings();
+    }
+
+    private AlertDialog orbitDialog;
+
+    public void showOrbitGifs() {
+        if (orbitDialog != null || mInputView == null || mInputView.getWindowToken() == null) return;
+        final AlertDialog dialog = OrbitGifs.INSTANCE.picker(this, mInputView.getWindowToken());
+        if (dialog == null) return;
+        dialog.setOnDismissListener(d -> { if (orbitDialog == d) orbitDialog = null; });
+        orbitDialog = dialog;
+        dialog.show();
     }
 
     public boolean showInputPickerDialog() {

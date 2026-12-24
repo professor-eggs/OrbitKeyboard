@@ -159,6 +159,15 @@ class SuggestionStripView(context: Context, attrs: AttributeSet?, defStyle: Int)
         }
 
         // toolbar keys setup (no need to hide them any more when locked, because then suggestion strip is gone anyway
+        toolbar.addView(TextView(context).apply {
+            layoutParams = createToolbarKeyLayoutParams()
+            text = "GIF"
+            contentDescription = "Offline GIFs"
+            gravity = android.view.Gravity.CENTER
+            setTypeface(android.graphics.Typeface.DEFAULT_BOLD)
+            setTextColor(colors.get(ColorType.KEY_TEXT))
+            setOnClickListener { (listener as? helium314.keyboard.latin.LatinIME)?.showOrbitGifs() }
+        })
         for (key in getEnabledToolbarKeys(context.prefs())) {
             val button = createToolbarKey(context, key)
             button.layoutParams = createToolbarKeyLayoutParams()

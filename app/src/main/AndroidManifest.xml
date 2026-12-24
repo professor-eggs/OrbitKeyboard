@@ -45,6 +45,13 @@ SPDX-License-Identifier: Apache-2.0 AND GPL-3.0-only
             tools:remove="android:appComponentFactory"
             tools:targetApi="33">
 
+        <activity android:name=".GifImportActivity" android:exported="false"
+            android:directBootAware="false" android:excludeFromRecents="true"
+            android:theme="@android:style/Theme.Material.Light.NoActionBar" />
+        <provider android:name=".OrbitGifProvider" android:exported="false"
+            android:directBootAware="false" android:grantUriPermissions="true"
+            android:authorities="${applicationId}.orbitgifs" />
+
         <!-- Services -->
         <service android:name="LatinIME"
                 android:label="@string/english_ime_name"

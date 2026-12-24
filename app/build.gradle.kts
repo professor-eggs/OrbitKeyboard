@@ -12,8 +12,8 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "io.github.gplaider.keliboard"
-        minSdk = 21
+        applicationId = "app.orbitkeyboard.ime"
+        minSdk = 28
         targetSdk = 36
         versionCode = 4080
         versionName = "4.0.8"
@@ -72,7 +72,7 @@ android {
             }
             variant.outputs.forEach { output ->
                 if (output is com.android.build.api.variant.impl.VariantOutputImpl) {
-                    output.outputFileName = "KeliBoard_${defaultConfig.versionName}-${variant.buildType}.apk"
+                    output.outputFileName = "OrbitKeyboard_${defaultConfig.versionName}-${variant.buildType}.apk"
                 }
             }
         }

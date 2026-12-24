@@ -1,3 +1,27 @@
+# Orbit Keyboard
+
+An experimental Android 9+ fork of [KeliBoard](https://github.com/GPLaider/KeliBoard) with an offline GIF library. The package ID is `app.orbitkeyboard.ime`, separate from KeliBoard. Upstream’s documentation, credits and licensing follow below. Its download links install KeliBoard.
+
+## Try the GIF panel
+
+1. Expand the keyboard toolbar and tap **GIF**.
+2. Choose **Add GIFs**. Select local GIF files in Android’s document picker, up to 32 per import.
+3. Return to the text field, reopen **GIF**, and tap an animation to insert it. Long-press a tile to remove the local copy. Your original file is untouched.
+
+Orbit keeps its copies in private app storage, outside the disposable cache. Repeated imports of identical bytes share one copy. The library holds up to 100 files or 128 MiB. Each GIF must be at most 8 MiB and 2048 pixels per side. Clearing app data or uninstalling Orbit removes this library. Keep your originals.
+
+The GIF flow needs no network permission, account, clipboard, media-library scan or external search provider. It is disabled in password fields and while locked. A compatible editor receives temporary read access to the selected GIF via Android’s Commit Content API. The editor can copy or upload the file. Its own policies determine animation support, draft persistence, offline queuing and retries. Leave a GIF in the library until its message sends.
+
+This first version uses manual imports. No server sync, remote search or outgoing message queue is included.
+
+## Development
+
+Use JDK 21, Android SDK 36, build tools 35 and NDK 28.0.13004108. Run `./gradlew :app:assembleDebugNoMinify` for a development APK and `./gradlew :app:testDebugNoMinifyUnitTest --tests '*OrbitGifTest'` for the file-sharing tests. Test in a non-sensitive editor before using a development keyboard for daily typing.
+
+---
+
+## Upstream project
+
 <p align="center">
   <img src="art/logo/keliboard-logo-512.png" alt="KeliBoard logo" width="128" height="128" />
 </p>

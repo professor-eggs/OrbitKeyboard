@@ -9,11 +9,11 @@
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2"
     tools:ignore="MissingTranslation">
     <!-- Name of Android spell checker service. The app name should not be translated. -->
-    <string name="spell_checker_service_name">KeliBoard Spell Checker</string>
+    <string name="spell_checker_service_name">Orbit Keyboard Spell Checker</string>
     <!-- Title for IME settings screen. The app name should not be translated. -->
-    <string name="ime_settings">KeliBoard Settings</string>
+    <string name="ime_settings">Orbit Keyboard Settings</string>
     <!-- Title for the spell checking service settings screen. The app name should not be translated. -->
-    <string name="android_spell_checker_settings">KeliBoard Spell Checker Settings</string>
+    <string name="android_spell_checker_settings">Orbit Keyboard Spell Checker Settings</string>
     <!-- Option to provide vibrate/haptic feedback on keypress -->
     <string name="vibrate_on_keypress">Vibrate on keypress</string>
     <!-- Option to provide vibrate/haptic feedback on keypress even in do not disturb mode -->
@@ -230,7 +230,7 @@
     <string name="backup_clipboard_history_summary">Unencrypted; includes pinned and recent clipboard items.</string>
     <string name="backup_typing_history">Learned words and typing history</string>
     <string name="backup_typing_history_summary">Unencrypted; includes learned words, typing history, and blacklists.</string>
-    <string name="personal_dictionary_unavailable">Personal dictionary unavailable. Enable KeliBoard, or turn off the personal dictionary option.</string>
+    <string name="personal_dictionary_unavailable">Personal dictionary unavailable. Enable Orbit Keyboard, or turn off the personal dictionary option.</string>
     <string name="personal_dictionary_restore_failed">Unable to restore personal dictionary entries.</string>
     <string name="personal_dictionary_rollback_failed">Some newly restored dictionary entries could not be removed.</string>
     <!-- Preferences item for showing pinned clipboard items first -->
@@ -1243,7 +1243,7 @@ New dictionary:
     <!-- Info dialog main message (other sections in different strings)
      string will probably be removed once data gathering is finished (end of 2026 latest) -->
     <string name="gesture_data_background_gathering_info_message">
-        Turning on background data collection allows KeliBoard to record gestures you type in other apps.
+        Turning on background data collection allows Orbit Keyboard to record gestures you type in other apps.
         This is very useful for the gesture typing project as it can produce a considerable amount of data, albeit at lower quality than active gathering.
         Background data collection is not a replacement for actively gathered data, it is meant to be an addition, as data quality is more important than quantity.\n\n
         Background gathering has high potential of collecting data that you may consider too private to share, even when published anonymously.
