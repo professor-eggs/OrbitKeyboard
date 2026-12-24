@@ -51,7 +51,7 @@ class ShadowInputMethodManager2 : ShadowInputMethodManager() {
     override fun getInputMethodList() = listOf(InputMethodInfo(
         BuildConfig.APPLICATION_ID,
         "LatinIME",
-        if (BuildConfig.BUILD_TYPE == "debug" || BuildConfig.BUILD_TYPE == "debugNoMinify") "KeliBoard debug" else "KeliBoard",
+        if (BuildConfig.BUILD_TYPE == "debug" || BuildConfig.BUILD_TYPE == "debugNoMinify") "Orbit Keyboard Dev" else "Orbit Keyboard",
         null,
     ))
     @Implementation
